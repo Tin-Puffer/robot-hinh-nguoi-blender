@@ -1,0 +1,649 @@
+{
+ "title": "Robot hình người đang tiến hóa đến mức nào?",
+ "channel": "hieu-biet-cong-nghe",
+ "format": "landscape",
+ "tts": "zerotts",
+ "voice": "quangminh",
+ "tempo": 1.0,
+ "rate": "+0%",
+ "captions": false,
+ "theme": {
+  "label": "HIỂU BIẾT CÔNG NGHỆ",
+  "accent": "#38bdf8"
+ },
+ "segments": [
+  {
+   "scene": "doc",
+   "text": "Trong lúc bạn đang xem video này, ở một số nhà máy trên thế giới, robot hình người đã bắt đầu làm những công việc vốn dành cho con người. Chúng đi lại, vận chuyển linh kiện, và làm việc ngay bên cạnh những dây chuyền sản xuất đang chạy.",
+   "doc": {
+    "shot": "carline",
+    "tag": "TÁI HIỆN 3D"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Tại nhà máy BMW ở Spartanburg, nước Mỹ, một robot Figure không hai đã hỗ trợ sản xuất hơn ba mươi nghìn chiếc xe BMW X3 trong khoảng mười tháng. Không phải trong phim khoa học viễn tưởng, mà trên một dây chuyền thật.",
+   "doc": {
+    "shot": "carline_high",
+    "stat": {
+     "value": 30000,
+     "suffix": "+ xe",
+     "label": "BMW X3 có sự hỗ trợ của Figure 02 · ~10 tháng",
+     "at": "ba mươi"
+    },
+    "source": "Nguồn: BMW Group, 2026"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nhưng điều đáng kinh ngạc nhất không nằm ở hình dáng giống con người. Mà ở cách hàng nghìn linh kiện vô tri phối hợp với nhau, để tạo ra một cỗ máy biết quan sát, biết giữ thăng bằng, và biết hành động.",
+   "doc": {
+    "shot": "explode_hero"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Hôm nay, chúng ta sẽ theo dõi quá trình ra đời của một robot như vậy, từ con số không. Nhưng trước khi lắp linh kiện đầu tiên, có một câu hỏi cần được trả lời: tại sao phải chế tạo robot giống con người?",
+   "doc": {
+    "shot": "lab_lights",
+    "title": [
+     "ROBOT HÌNH NGƯỜI",
+     "Khi AI bước ra thế giới thật"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Hãy nhìn những robot công nghiệp đã tồn tại từ nhiều thập kỷ. Chúng hàn khung xe, nâng vật nặng, và lặp lại một chuyển động với độ chính xác đáng kinh ngạc. Nhưng mỗi robot thường chỉ làm một nhóm việc nhất định, ở một vị trí cố định, trong một môi trường đã được chuẩn bị sẵn.",
+   "doc": {
+    "shot": "arms_line",
+    "chapter": [
+     2,
+     "Tại sao phải giống con người?"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nếu chỉ cần chở hàng trên một mặt sàn bằng phẳng, robot có bánh xe thường đơn giản và hiệu quả hơn. Vậy tại sao các công ty lại dồn công sức chế tạo một cỗ máy có hai chân, vốn khó điều khiển hơn rất nhiều?",
+   "doc": {
+    "shot": "wheel_vs_legs"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Câu trả lời nằm ngay trong ngôi nhà của bạn. Chiều cao tay nắm cửa, vị trí công tắc điện, cầu thang, bàn ghế, cho đến dụng cụ nhà bếp. Gần như tất cả đều được thiết kế theo kích thước và cách vận động của con người.",
+   "doc": {
+    "shot": "house_measure"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Một robot có hình dáng giống chúng ta có thể dùng chính những không gian và dụng cụ đó. Thay vì xây lại cả một nhà máy dành riêng cho robot, các kỹ sư muốn tạo ra robot thích nghi được với nhà máy đang có.",
+   "doc": {
+    "shot": "workbench"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Mỗi công ty lại theo đuổi một hướng đi khác nhau. Tesla phát triển Optimus cho những công việc lặp lại, hoặc không phù hợp với con người. Agility Robotics thì đưa robot Digit vào việc vận chuyển hàng hóa trong kho.",
+   "doc": {
+    "shot": "expo_two",
+    "labels": [
+     "TESLA OPTIMUS",
+     "AGILITY DIGIT"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Công ty 1X thậm chí còn phát triển NEO, một robot hướng đến gia đình. Và ngay tại Việt Nam, VinMotion, thành viên của Vingroup, đã đưa robot hình người Motion hai đến triển lãm công nghệ CES ở Las Vegas, vào đầu năm hai nghìn không trăm hai mươi sáu.",
+   "doc": {
+    "shot": "map_vn",
+    "card": {
+     "title": "VINMOTION · MOTION 2",
+     "lines": [
+      "CES 2026 · Las Vegas"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Tuy nhiên, có hình dáng giống con người không có nghĩa là có khả năng như con người. Để tái tạo những chuyển động tưởng chừng rất đơn giản, các kỹ sư phải giải hàng loạt bài toán cơ khí. Và mọi thứ bắt đầu từ bộ xương.",
+   "doc": {
+    "shot": "assembly_start"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Bên dưới lớp vỏ bóng bẩy của một robot hình người là một bộ khung chịu lực. Nó đóng vai trò như bộ xương, giữ cho cơ thể không biến dạng khi di chuyển hay nâng đồ. Nhưng khung càng nặng, robot càng tốn nhiều năng lượng để vận động.",
+   "doc": {
+    "shot": "frame_build",
+    "chapter": [
+     3,
+     "Giải phẫu một robot hình người"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Tiếp theo là những bộ phận tạo ra chuyển động. Con người dùng cơ bắp để kéo xương, còn nhiều robot hình người hiện đại dùng bộ truyền động điện. Chúng biến điện năng từ pin thành lực xoay ở từng khớp.",
+   "doc": {
+    "shot": "actuator_macro",
+    "label3d": "BỘ TRUYỀN ĐỘNG"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Hãy thử gập khuỷu tay của bạn. Đó là một chuyển động khá đơn giản, chủ yếu theo một hướng. Nhưng khớp vai thì phức tạp hơn nhiều: bạn có thể đưa tay ra trước, sang ngang, hoặc xoay theo nhiều hướng khác nhau.",
+   "doc": {
+    "shot": "shoulder_axes"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Trong kỹ thuật robot, người ta dùng khái niệm bậc tự do, để chỉ số chuyển động độc lập mà một hệ thống có thể thực hiện. Càng nhiều bậc tự do, robot càng làm được những tư thế phức tạp. Đổi lại, việc điều khiển cả cơ thể cũng khó hơn rất nhiều.",
+   "doc": {
+    "shot": "dof_glow",
+    "card": {
+     "title": "BẬC TỰ DO",
+     "lines": [
+      "Số chuyển động độc lập của cơ thể robot"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Ví dụ, robot G1 của Unitree có hai mươi ba bậc tự do ở phiên bản tiêu chuẩn. Còn Atlas chạy hoàn toàn bằng điện, được Boston Dynamics giới thiệu tại CES đầu năm hai nghìn không trăm hai mươi sáu, có tới năm mươi sáu bậc tự do.",
+   "doc": {
+    "shot": "ref_g1_atlas",
+    "labels": [
+     "UNITREE G1 · 23",
+     "ATLAS · 56"
+    ],
+    "source": "Nguồn: Unitree · Boston Dynamics"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nhưng nhiều khớp hơn chưa chắc đã hữu ích hơn. Hãy nhìn bàn tay của chúng ta. Chỉ để cầm một quả trứng, bạn đã phối hợp nhiều ngón tay và điều chỉnh lực liên tục, mà gần như không cần suy nghĩ.",
+   "doc": {
+    "shot": "hand_build"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Với robot, cầm quá nhẹ thì vật rơi. Cầm quá mạnh thì vật vỡ. Vì vậy, một số robot được trang bị cảm biến xúc giác ở đầu ngón tay, để biết mình đang chạm vào đâu, và điều chỉnh lực cầm cho phù hợp.",
+   "doc": {
+    "shot": "egg_test"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Mọi bộ phận ấy đều cần năng lượng. Pin phải cấp điện cùng lúc cho động cơ, máy tính, camera và hàng loạt cảm biến. Một robot có thể chuyển động rất ấn tượng, nhưng nếu nhanh hết pin, hay thường xuyên quá nhiệt, nó vẫn khó làm được việc thật.",
+   "doc": {
+    "shot": "battery_flow"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Để biết cơ thể đang ở tư thế nào, robot còn cần cảm biến đo góc khớp, gia tốc, và hướng nghiêng của thân. Nhờ đó, hệ thống điều khiển biết chân đang đặt ở đâu, tay đang duỗi bao xa, và cơ thể đang nghiêng về phía nào.",
+   "doc": {
+    "shot": "test_tether"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Đến đây, robot của chúng ta đã có bộ xương, cơ bắp nhân tạo, bàn tay, và nguồn năng lượng. Nó đã làm được những chuyển động cơ bản. Nhưng nếu đặt một chiếc cốc trước mặt, làm sao nó biết đó là chiếc cốc, chứ không phải một vật cản?",
+   "doc": {
+    "shot": "shell_fit"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Một cơ thể hoàn chỉnh vẫn chưa đủ. Để thực sự bước vào thế giới của chúng ta, robot cần một thứ quan trọng hơn: khả năng nhìn, và hiểu những gì đang diễn ra xung quanh.",
+   "doc": {
+    "shot": "eyes_on"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Đây là thế giới robot nhìn thấy khi camera được bật lên. Nhưng với máy tính, hình ảnh ban đầu chỉ là những con số biểu diễn màu sắc và độ sáng. Nó không tự biết đâu là cái bàn, đâu là chiếc cốc, hay vật nào có thể di chuyển.",
+   "doc": {
+    "shot": "pov_pixels",
+    "chapter": [
+     4,
+     "Robot nhìn thế giới như thế nào?"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Để giải quyết, robot dùng những mô hình trí tuệ nhân tạo đã được huấn luyện để nhận ra đặc điểm trong hình ảnh: hình dạng, màu sắc, và mối liên hệ giữa các vật. Nhờ đó, nó nhận ra chiếc cốc trên bàn, ngay cả khi góc nhìn thay đổi.",
+   "doc": {
+    "shot": "pov_detect"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nhưng nhận ra một vật chưa có nghĩa là biết cách chạm vào nó. Robot còn phải biết vật cách mình bao xa, nằm ở độ cao nào, và trên đường đi có chướng ngại vật gì. Đây là lúc thông tin về chiều sâu trở nên quan trọng.",
+   "doc": {
+    "shot": "depth_view"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nhiều robot dùng camera đo chiều sâu, hoặc cảm biến laser, để dựng lại hình khối của căn phòng. Chẳng hạn, Unitree trang bị cho G1 cả camera chiều sâu lẫn cảm biến laser ba chiều.",
+   "doc": {
+    "shot": "lidar_scan",
+    "source": "Nguồn: Unitree"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Ngay cả khi đã thấy chiếc cốc, robot vẫn gặp một vấn đề: khi cánh tay vươn ra, chính bàn tay có thể che mất vật khỏi camera trên đầu. Vì thế, Figure đã đặt thêm camera ngay trong lòng bàn tay của robot Figure không ba, cùng với cảm biến xúc giác ở đầu ngón.",
+   "doc": {
+    "shot": "palm_cam",
+    "source": "Nguồn: Figure AI"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Giờ hãy giao cho robot một yêu cầu: lấy chiếc cốc màu xanh trên bàn, và đặt vào khay. Với con người, đây là một câu rất đơn giản. Nhưng với robot, nó chứa cả chuỗi thông tin cần xử lý.",
+   "doc": {
+    "shot": "command_cup",
+    "prompt": "Lấy chiếc cốc màu xanh và đặt vào khay"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Hệ thống phải nối câu nói với những gì camera đang thấy, xác định vật cần lấy, nơi cần đặt, rồi lên chuỗi hành động. Hướng phát triển này được gọi là mô hình thị giác, ngôn ngữ và hành động.",
+   "doc": {
+    "shot": "vla_core",
+    "card": {
+     "title": "THỊ GIÁC · NGÔN NGỮ · HÀNH ĐỘNG",
+     "lines": [
+      "Vision-Language-Action"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Tháng một năm hai nghìn không trăm hai mươi sáu, Figure công bố mô hình Helix không hai. Trong video trình diễn, robot tự làm một chuỗi việc kéo dài khoảng bốn phút trong nhà bếp: đi lại, lấy bát đĩa, xếp đồ, và vận hành máy rửa bát, mà không cần con người can thiệp.",
+   "doc": {
+    "shot": "kitchen_auto",
+    "stat": {
+     "value": 4,
+     "suffix": " phút",
+     "label": "61 thao tác liên tiếp, tự chủ trong bài thử",
+     "at": "bốn phút"
+    },
+    "source": "Nguồn: Figure AI, 27/01/2026"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nhưng một màn trình diễn thành công không có nghĩa robot xử lý được mọi tình huống ngoài đời. Đồ vật đổi chỗ, ánh sáng quá yếu, hay một thứ chưa từng gặp, đều có thể khiến nó mắc lỗi. Trí tuệ bên trong nó vẫn chưa phải trí thông minh toàn diện như con người.",
+   "doc": {
+    "shot": "kitchen_confused",
+    "status": "CẦN ĐÁNH GIÁ LẠI"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Và còn một vấn đề lớn hơn. Biết chiếc cốc ở đâu không có nghĩa là có thể bước đến và cầm lấy nó. Trước mọi việc hữu ích, robot phải thành thạo một kỹ năng mà con người học từ khi còn rất nhỏ: đứng vững, và bước đi.",
+   "doc": {
+    "shot": "first_step"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Khi bạn bước đi, cơ thể liên tục điều chỉnh hàng loạt cơ bắp để không ngã, gần như theo bản năng. Nhưng với một robot nặng hàng chục ki lô gam, chỉ một sai lệch nhỏ cũng có thể khiến cả cơ thể mất thăng bằng.",
+   "doc": {
+    "shot": "stumble",
+    "chapter": [
+     5,
+     "Robot học đi như thế nào?"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nếu để robot thật tập đi rồi ngã liên tục, các kỹ sư sẽ mất rất nhiều thời gian sửa chữa. Vậy tại sao không tạo ra một thế giới, nơi robot được phép sai, mà không làm hỏng một linh kiện nào?",
+   "doc": {
+    "shot": "to_sim"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Trong môi trường mô phỏng, các kỹ sư có thể tạo ra hàng nghìn bản sao của cùng một robot, và cho chúng luyện tập cùng lúc. Có robot đi trên mặt phẳng, có robot tập leo dốc, có robot phải thích nghi với mặt đất gồ ghề.",
+   "doc": {
+    "shot": "sim_field"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Phương pháp được dùng rộng rãi ở đây là học tăng cường. Mỗi khi robot tiến gần mục tiêu hơn, hệ thống cộng cho nó một điểm thưởng. Qua vô số lần thử, mô hình tự tìm ra cách điều khiển cơ thể mang lại kết quả tốt nhất.",
+   "doc": {
+    "shot": "rl_three",
+    "card": {
+     "title": "HỌC TĂNG CƯỜNG",
+     "lines": [
+      "Thử · sai · nhận thưởng · lặp lại"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nhưng thế giới thật không hoàn hảo như trong máy tính. Sàn có thể trơn hơn, động cơ có thể phản ứng chậm hơn, vật mang theo có thể nặng hơn. Vì vậy, các kỹ sư cố tình đưa những khác biệt ấy vào bài tập, để robot không bị bất ngờ.",
+   "doc": {
+    "shot": "domain_rand"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Khi huấn luyện xong, bộ điều khiển đã học được nạp vào robot thật. Người ta gọi đây là chuyển giao từ mô phỏng sang thực tế. Năm hai nghìn không trăm hai mươi tư, một nhóm nghiên cứu ở Đại học California, Berkeley, đã cho thấy robot hình người có thể học đi hoàn toàn trong mô phỏng, rồi bước ra thế giới thật.",
+   "doc": {
+    "shot": "sim2real",
+    "card": {
+     "title": "SIM-TO-REAL",
+     "lines": [
+      "Từ mô phỏng đến thực tế"
+     ]
+    },
+    "source": "Nguồn: Radosavovic và cộng sự, Science Robotics 2024"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Robot cũng có thể học cầm đồ vật bằng cách quan sát con người làm trước. Kỹ sư thực hiện thao tác, hệ thống ghi lại chuyển động, rồi robot luyện tập cho đến khi phối hợp được tay, ngón tay và cả cơ thể.",
+   "doc": {
+    "shot": "teleop_demo"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Cuối cùng, robot của chúng ta đã biết bước đi, giữ thăng bằng và làm những thao tác cơ bản. Nhưng e rờ không một chỉ là một robot minh họa. Ngoài đời thật, một cuộc đua công nghệ đang diễn ra quyết liệt.",
+   "doc": {
+    "shot": "door_expo"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nếu những năm trước là cuộc đua đưa trí tuệ nhân tạo vào máy tính, thì năm hai nghìn không trăm hai mươi sáu chứng kiến một cuộc đua khác: đưa trí tuệ nhân tạo vào những cỗ máy có thể chạm vào thế giới thật.",
+   "doc": {
+    "shot": "expo_map",
+    "chapter": [
+     6,
+     "Cuộc đua robot hình người"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Tháng mười năm hai nghìn không trăm hai mươi sáu, Tesla cho biết đã bắt đầu sản xuất Optimus trên dây chuyền tại nhà máy Fremont, dù mới ở giai đoạn đầu. Tham vọng của hãng là biến robot hình người thành sản phẩm sản xuất hàng loạt.",
+   "doc": {
+    "shot": "optimus_line",
+    "labels": [
+     "TESLA OPTIMUS"
+    ],
+    "source": "Nguồn: Tesla, báo cáo quý 3/2026"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Figure thì tích lũy kinh nghiệm từ môi trường làm việc thật. Sau Figure không hai, thế hệ Figure không ba tiếp tục được đưa vào nhà máy BMW ở Spartanburg, lần này cho những công việc hậu cần phức tạp hơn.",
+   "doc": {
+    "shot": "fig03_bmw",
+    "labels": [
+     "FIGURE 03 × BMW"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Boston Dynamics nổi tiếng với khả năng điều khiển chuyển động. Sau nhiều năm phát triển, Atlas phiên bản sản phẩm chạy hoàn toàn bằng điện đã ra mắt, với những lô đầu tiên dành cho Hyundai và Google DeepMind.",
+   "doc": {
+    "shot": "atlas_spin",
+    "labels": [
+     "BOSTON DYNAMICS ATLAS"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Agility Robotics không cố để Digit làm mọi thứ. Họ tập trung vào một việc cụ thể: chuyển thùng hàng trong kho. Tại một trung tâm của GXO ở Mỹ, Digit đã vận chuyển hơn một trăm nghìn thùng hàng.",
+   "doc": {
+    "shot": "warehouse_digit",
+    "stat": {
+     "value": 100000,
+     "suffix": "+",
+     "label": "thùng hàng Digit đã vận chuyển tại GXO",
+     "at": "một trăm"
+    },
+    "source": "Nguồn: Agility Robotics, GXO"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Công ty 1X thì muốn đưa NEO vào những ngôi nhà bình thường. Nhưng với những việc phức tạp robot chưa biết làm, hãng vẫn cho phép chuyên gia điều khiển từ xa hỗ trợ. Điều đó cho thấy robot gia đình còn một chặng đường dài để tự chủ hoàn toàn.",
+   "doc": {
+    "shot": "neo_home",
+    "labels": [
+     "1X NEO"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Trung Quốc là một đối thủ đáng gờm, với những cái tên như Unitree, AgiBot hay UBTech. Họ không chỉ cạnh tranh bằng khả năng vận động, mà còn bằng giá thành, tốc độ ra sản phẩm, và lợi thế từ chuỗi cung ứng linh kiện.",
+   "doc": {
+    "shot": "china_line"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Và Việt Nam cũng đã bước vào cuộc đua. Sau Motion một, VinMotion giới thiệu Motion hai tại CES hai nghìn không trăm hai mươi sáu, rồi tiếp tục hé lộ dòng robot nhỏ gọn MiniMotion vào giữa năm.",
+   "doc": {
+    "shot": "vn_timeline",
+    "card": {
+     "title": "VINMOTION",
+     "lines": [
+      "Motion 1 → Motion 2 (CES 2026) → MiniMotion"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nhìn những bước tiến ấy, có lẽ bạn nghĩ chẳng bao lâu nữa nhà nào cũng có một robot hình người. Nhưng theo Liên đoàn Robot Quốc tế, cả thế giới năm hai nghìn không trăm hai mươi lăm chỉ bán được khoảng bảy nghìn robot hình người cỡ lớn cho mục đích thương mại và chuyên nghiệp.",
+   "doc": {
+    "shot": "ifr_stat",
+    "stat": {
+     "value": 7000,
+     "prefix": "≈",
+     "label": "robot hình người cỡ lớn bán ra năm 2025",
+     "at": "bảy nghìn"
+    },
+    "source": "Nguồn: IFR World Robotics 2026"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Khoảng cách giữa những màn trình diễn và việc dùng rộng rãi vẫn còn rất lớn. Và để hiểu vì sao, ta không cần đưa e rờ không một vào một nhà máy phức tạp. Chỉ cần đặt trước mặt nó, một chiếc áo thun.",
+   "doc": {
+    "shot": "tshirt_intro"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Gấp một chiếc áo là việc bạn có thể làm trong lúc xem ti vi. Nhưng với robot, đây là một bài toán rất khó. Máy tính có thể làm những phép tính vượt xa con người, nhưng lại vật lộn với những kỹ năng vận động mà một đứa trẻ cũng làm được.",
+   "doc": {
+    "shot": "split_compute",
+    "chapter": [
+     7,
+     "Vì sao việc đơn giản lại khó?"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Hiện tượng này được gọi là nghịch lý Moravec, theo tên nhà nghiên cứu robot Hans Moravec. Những việc ta thấy khó chưa chắc đã khó với máy. Còn những việc ta làm theo bản năng lại đòi hỏi một hệ thống điều khiển vô cùng phức tạp.",
+   "doc": {
+    "shot": "moravec",
+    "card": {
+     "title": "NGHỊCH LÝ MORAVEC",
+     "lines": [
+      "Việc khó với người dễ với máy · và ngược lại"
+     ]
+    }
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Hãy nhìn kỹ chiếc áo này. Khác với một khối kim loại, hình dạng của nó thay đổi mỗi khi robot chạm vào. Một góc áo bị che khuất, tay áo gập vào trong, và chỉ một cử động nhỏ cũng làm thay đổi toàn bộ trạng thái của nó.",
+   "doc": {
+    "shot": "cloth"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Năm hai nghìn không trăm hai mươi hai, dự án SpeedFolding đã cho một hệ thống hai cánh tay robot gấp quần áo với tỷ lệ thành công chín mươi ba phần trăm, trung bình dưới hai phút mỗi chiếc. Một kết quả ấn tượng, nhưng trong điều kiện phòng thí nghiệm.",
+   "doc": {
+    "shot": "speedfolding",
+    "stat": {
+     "value": 93,
+     "suffix": "%",
+     "label": "gấp thành công · trung bình < 2 phút",
+     "at": "chín mươi ba"
+    },
+    "source": "Nguồn: Avigal và cộng sự, IROS 2022"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Trong nhà máy, robot lặp một thao tác hàng nghìn lần với những linh kiện gần như giống hệt nhau. Nhưng trong một ngôi nhà, mỗi chiếc áo, chiếc cốc, mỗi cách sắp xếp đồ đạc đều khác. Chính sự đa dạng đó khiến robot đa năng khó làm hơn rất nhiều.",
+   "doc": {
+    "shot": "factory_vs_home"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Rồi còn giới hạn năng lượng. Robot càng làm nhiều, càng tốn điện cho động cơ và máy tính. Nếu phải dừng lại sạc pin hay bảo trì thường xuyên, hiệu quả làm việc của nó sẽ giảm đi đáng kể.",
+   "doc": {
+    "shot": "battery_drain"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "An toàn cũng là chuyện không thể xem nhẹ. Một cỗ máy nặng, nhiều khớp chuyển động, phải biết khi nào cần giảm tốc, dừng lại, hay tránh va chạm với con người. Bởi một sai sót của trí tuệ nhân tạo trong thế giới vật lý có thể gây ra hậu quả thật.",
+   "doc": {
+    "shot": "safety_zone",
+    "status": "NGƯỜI ĐANG ĐẾN GẦN · GIẢM TỐC"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Và cuối cùng là giá thành. Khi ra mắt, Unitree công bố giá khởi điểm của G1 vào khoảng mười sáu nghìn đô la Mỹ. Nhưng tiền mua robot chỉ là một phần. Doanh nghiệp còn phải tính chi phí tích hợp, huấn luyện, bảo trì và vận hành.",
+   "doc": {
+    "shot": "price",
+    "stat": {
+     "value": 16000,
+     "prefix": "~",
+     "suffix": " USD",
+     "label": "giá khởi điểm Unitree G1 khi ra mắt",
+     "at": "mười sáu"
+    },
+    "source": "Nguồn: Unitree, 2024"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Một robot biết đi chưa chắc đã hữu ích. Một robot hữu ích chưa chắc đã đủ an toàn và đủ rẻ để dùng rộng rãi. Nhưng giả sử một ngày, con người giải được tất cả những bài toán ấy, cuộc sống của chúng ta sẽ thay đổi thế nào?",
+   "doc": {
+    "shot": "shirt_folded"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Có lẽ câu hỏi nhiều người quan tâm nhất không phải robot làm được gì. Mà là khi robot làm được những việc chúng ta đang làm, công việc của con người sẽ ra sao?",
+   "doc": {
+    "shot": "city_future",
+    "chapter": [
+     8,
+     "Khi robot bước vào xã hội"
+    ]
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Ở một số ngành, robot có thể nhận những việc lặp đi lặp lại, hoặc nặng nhọc. Điều đó có thể làm giảm nhu cầu ở một số vị trí, nhưng cũng tạo ra những công việc mới: vận hành, bảo trì, và phát triển robot. Và sự chuyển đổi ấy sẽ không diễn ra giống nhau ở mọi nơi.",
+   "doc": {
+    "shot": "worker_teach"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Robot còn có thể giúp giải một bài toán khác đang ngày càng rõ. Theo Tổ chức Y tế Thế giới, đến năm hai nghìn không trăm ba mươi, cứ sáu người trên thế giới sẽ có một người từ sáu mươi tuổi trở lên.",
+   "doc": {
+    "shot": "elder_stat",
+    "stat": {
+     "value": 1,
+     "prefix": "1/",
+     "suffix": "6",
+     "label": "người trên thế giới từ 60 tuổi trở lên · dự báo 2030",
+     "at": "sáu người"
+    },
+    "source": "Nguồn: WHO"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nếu đủ an toàn, robot có thể giúp lấy đồ, làm những việc vặt trong nhà, hay kết nối người cao tuổi với người chăm sóc. Nhưng máy móc không thể thay thế sự quan tâm, và sự gắn kết giữa người với người.",
+   "doc": {
+    "shot": "elder_help",
+    "tag": "MINH HỌA ỨNG DỤNG TƯƠNG LAI"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Và khi robot bước vào không gian riêng tư, chúng ta sẽ phải trả lời thêm nhiều câu hỏi. Dữ liệu từ camera được lưu ở đâu? Ai chịu trách nhiệm nếu robot gây ra sự cố? Tiêu chuẩn an toàn và quyền riêng tư sẽ quan trọng không kém bản thân công nghệ.",
+   "doc": {
+    "shot": "privacy"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Trong nhiều thập kỷ, chúng ta chế tạo máy móc để mở rộng sức mạnh cơ bắp. Rồi chúng ta tạo ra máy tính để mở rộng khả năng xử lý thông tin. Và giờ đây, hai con đường ấy đang hội tụ trong cùng một cỗ máy.",
+   "doc": {
+    "shot": "montage"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Hãy nhìn lại robot của chúng ta. Ban đầu, nó chỉ là những mảnh kim loại trên một bàn lắp ráp. Giờ đây, sau khi được trang bị cảm biến, được huấn luyện, và vượt qua hàng loạt bài kiểm tra, e rờ không một đã sẵn sàng cho bước đi cuối cùng.",
+   "doc": {
+    "shot": "recap"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Cánh cửa đang mở ra. Nhưng câu hỏi lớn nhất của thời đại robot có lẽ không phải khi nào máy móc sẽ giống con người. Mà là chúng ta sẽ dùng những cỗ máy ấy như thế nào, để cuộc sống của con người trở nên tốt đẹp hơn.",
+   "doc": {
+    "shot": "door_open"
+   }
+  },
+  {
+   "scene": "doc",
+   "text": "Nếu có một robot hình người, bạn muốn nó giúp mình việc gì đầu tiên? Hãy để lại câu trả lời bên dưới, và đăng ký kênh Hiểu Biết Công Nghệ. Bởi đằng sau mỗi công nghệ quen thuộc, luôn có cả một thế giới đang chờ ta khám phá.",
+   "doc": {
+    "shot": "outro",
+    "outro": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+  "brand": "Hiểu Nhanh",
+  "theme": {
+    "bgFrom": "#0b1630",
+    "bgTo": "#1d3b8f",
+    "accent": "#ffd166",
+    "text": "#ffffff",
+    "muted": "#b8c4e6"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "seconds": 4,
+      "kicker": "Khoa học 60 giây",
+      "title": "Vì sao bầu trời màu xanh?",
+      "subtitle": "Câu trả lời nằm ở cách ánh sáng va vào không khí"
+    },
+    {
+      "type": "steps",
+      "seconds": 9,
+      "heading": "Chuyện gì xảy ra?",
+      "steps": [
+        { "icon": "☀️", "text": "Ánh sáng Mặt Trời là hỗn hợp của mọi màu" },
+        { "icon": "💨", "text": "Nó va vào các phân tử khí rất nhỏ trong khí quyển" },
+        { "icon": "🔵", "text": "Màu bước sóng ngắn (lam) bị hắt tung ra khắp nơi" }
+      ]
+    },
+    {
+      "type": "earth3d",
+      "seconds": 10,
+      "heading": "Nhìn từ không gian",
+      "captions": [
+        { "at": 0, "text": "Ánh sáng Mặt Trời mang đủ mọi màu" },
+        { "at": 3.5, "text": "Tia lam, tím chạm khí quyển và bị hắt tung" },
+        { "at": 7, "text": "Tia đỏ, vàng phần lớn đi thẳng qua" }
+      ],
+      "legend": [
+        { "label": "Lam/tím: tán xạ", "color": "#4cc9f0" },
+        { "label": "Đỏ: đi thẳng", "color": "#ef476f" }
+      ]
+    },
+    {
+      "type": "stat",
+      "seconds": 5,
+      "value": 5.9,
+      "decimals": 1,
+      "suffix": "×",
+      "label": "ánh sáng lam bị tán xạ mạnh hơn ánh sáng đỏ",
+      "note": "Tán xạ Rayleigh: tỉ lệ với 1/λ⁴"
+    },
+    {
+      "type": "bars",
+      "seconds": 7,
+      "heading": "Mức tán xạ theo màu",
+      "unit": "so với màu đỏ",
+      "bars": [
+        { "label": "Tím", "value": 9.4, "color": "#9b5de5" },
+        { "label": "Lam", "value": 5.9, "color": "#4cc9f0" },
+        { "label": "Lục", "value": 3.0, "color": "#52b788" },
+        { "label": "Vàng", "value": 2.1, "color": "#ffd166" },
+        { "label": "Đỏ", "value": 1.0, "color": "#ef476f" }
+      ]
+    },
+    {
+      "type": "outro",
+      "seconds": 6,
+      "title": "Thế sao trời không tím?",
+      "text": "Mặt Trời phát ít ánh sáng tím hơn, và mắt người nhạy với màu lam hơn nhiều.",
+      "cta": "Theo dõi để hiểu nhanh mỗi ngày"
+    }
+  ]
+}

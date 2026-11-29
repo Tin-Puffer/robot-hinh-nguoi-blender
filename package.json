@@ -1,0 +1,26 @@
+{
+  "name": "claude-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Explainer out/video.mp4",
+    "whatif:audio": ".venv/bin/python tools/build_whatif.py --all",
+    "whatif:render": "tools/render_all.sh"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/google-fonts": "^4.0.547",
+    "@remotion/three": "^4.0.547",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.547",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/three": "^0.170.0",
+    "typescript": "^7.0.2"
+  }
+}
